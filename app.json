@@ -1,0 +1,9 @@
+{
+  "name": "Pilger Group Website",
+  "description": "Pilger Group marketing site (EN/TR) with lead forms.",
+  "keywords": ["pilger", "logistics", "accounting", "cross-border"],
+  "env": {
+    "SENDGRID_API_KEY": { "required": false },
+    "SEND_FROM_EMAIL": { "required": false, "value": "no-reply@pilgergroup.ch" }
+  }
+}
